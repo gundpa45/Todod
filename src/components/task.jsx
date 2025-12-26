@@ -1,9 +1,9 @@
 import React, { useState } from "react";
 
-const Task = () => {
+const Task = (props) => {
   const [showInput, setShowInput] = useState(false);
   const [task, setTask] = useState("");
-  const [tasks, setTasks] = useState([]); // ✅ array
+  // const [tasks, setTasks] = useState([]); // ✅ array
 
   const day = new Date().toDateString();
 
@@ -12,9 +12,9 @@ const Task = () => {
   }
 
   function handleAddTask() {
-    if (task.trim() === "") return;
+   if (task.trim() === "") return;
 
-    setTasks([...tasks, task]); // ✅ correct
+    props.setTasks([...props.tasks, task]); // ✅ correct
     setTask("");
     setShowInput(false);
   }
@@ -56,8 +56,8 @@ const Task = () => {
 
       {/* ✅ Render tasks */}
       <div className="mt-4 space-y-2">
-        {tasks.map((t, index) => (
-          <div key={index} className="bg-gray-800 p-2 rounded">
+        {props.tasks.map((t, index) => (
+          <div key={index}  className="bg-gray-800 p-2 rounded">
             {t}
           </div>
         ))}
