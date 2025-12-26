@@ -1,24 +1,20 @@
-import React, { useState } from 'react'
-import Task from './components/task'
-import Menu from './components/Menu'
-import Day from './components/Day'
-
+import React, { useState } from "react";
+import Menu from "./components/Menu";
+import Task from "./components/Task";
+import Day from "./components/Day";
 
 const App = () => {
-
-  const [tasks,setTasks]=useState([]);
+  const [tasks, setTasks] = useState([]);
 
   return (
-    <div className='bg-[#DDE6D8] p-10 h-screen ' >
-       <div className=' bg-slate-900 border-neutral-50 h-full rounded-4xl  flex justify-between p-2 '>
-         <Menu/>
-        <Task tasks={tasks} setTasks={setTasks} />  
-      
+    <div className="bg-[#EEF2ED] min-h-screen p-6">
+      <div className="bg-white rounded-3xl shadow-lg flex gap-6 justify-between p-6 h-[90vh]">
+        <Menu />
+        <Task tasks={tasks} setTasks={setTasks} />
         <Day tasks={tasks} />
-       </div>
-
+      </div>
     </div>
-  )
-}
+  );
+};
 
-export default App
+export default App;

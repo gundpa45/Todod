@@ -1,68 +1,66 @@
 import React, { useState } from "react";
 
-const Task = (props) => {
+const Task = ({ tasks, setTasks }) => {
   const [showInput, setShowInput] = useState(false);
   const [task, setTask] = useState("");
-  // const [tasks, setTasks] = useState([]); // ✅ array
 
   const day = new Date().toDateString();
 
-  function newTask() {
-    setShowInput(true);
-  }
-
-  function handleAddTask() {
-   if (task.trim() === "") return;
-
-    props.setTasks([...props.tasks, task]); // ✅ correct
+  const handleAddTask = () => {
+    if (!task.trim()) return;
+    setTasks([...tasks, task]);
     setTask("");
     setShowInput(false);
-  }
+  };
 
   return (
-    <div className="text-white w-[320px]">
+    <div className="w-105">
+      
+      {/* Header */}
+      <div className="flex justify-between items-end mb-6">
+        <div>
+          <h1 className="text-3xl font-semibold">Today</h1>
+          <p className="text-sm text-gray-400">{day}</p>
+        </div>
 
-      <div className="flex justify-around items-center rounded-2xl">
-        <h1 className="text-4xl font-semibold">Today</h1>
-        <p className="pt-3">{day}</p>
-      </div>
-
-      <div className="mt-12">
         <button
-          onClick={newTask}
-          className="bg-blue-600 px-4 py-2 rounded-lg"
+          onClick={() => setShowInput(true)}
+          className="bg-blue-500 text-white px-4 py-2 rounded-xl hover:bg-blue-600"
         >
-          Add Task
+          + Add Task
         </button>
       </div>
 
+      {/* Input */}
       {showInput && (
-        <div className="mt-4 flex gap-2">
+        <div className="flex gap-2 mb-4">
           <input
-            type="text"
-            placeholder="Enter task..."
             value={task}
             onChange={(e) => setTask(e.target.value)}
-            className="px-3 py-2 rounded-lg w-full "
+            placeholder="Enter task..."
+            className="flex-1 px-3 py-2 border border-gray-200 rounded-xl outline-none"
           />
           <button
             onClick={handleAddTask}
-            className="bg-green-600 px-3 rounded-lg"
+            className="bg-green-500 text-white px-4 rounded-xl"
           >
             Save
           </button>
         </div>
       )}
 
-      {/* ✅ Render tasks */}
-      <div className="mt-4 space-y-2">
-        {props.tasks.map((t, index) => (
-          <div key={index}  className="bg-gray-800 p-2 rounded">
-            {t}
+      {/* Task List */}
+      <div className="space-y-3">
+        {tasks.map((t, index) => (
+          <div
+            key={index}
+            className="bg-white border border-gray-200 rounded-xl p-3 flex justify-between items-center hover:shadow-sm cursor-pointer"
+          >
+            <span>{t}</span>
+            <span className="text-gray-300">›</span>
           </div>
         ))}
       </div>
-
     </div>
   );
 };
