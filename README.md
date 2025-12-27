@@ -1,13 +1,25 @@
+## ⚠️ Backend Status Notice
+
+> **Important:** This project currently includes **frontend implementation only**.  
+> The **backend has not been developed yet**.
+
+If you want to:
+- Build a backend (Node.js / Express / MongoDB / REST APIs)
+- Add authentication & user management
+- Persist tasks, lists, and subtasks  
+
+You are **welcome to contribute** and use this project to **demonstrate and enhance your backend skills**.  
+All contributions are appreciated and encouraged 🚀
+
+---
+
 # 📝 Todo App (Open Source)
 
-A modern and clean **Todo application** built with **React + Vite + Tailwindcss**, designed to help users manage their daily tasks efficiently with a simple and intuitive user interface.
+A modern and clean **Todo application** built with **React + Vite + Tailwind CSS**, designed to help users manage their daily tasks efficiently with a simple and intuitive user interface.
 
-![Todo App UI]
-<img width="1883" height="855" alt="image" src="https://github.com/user-attachments/assets/d7da622a-c329-4c47-a06c-40716dbb4bce" />
+![Todo App UI](https://github.com/user-attachments/assets/d7da622a-c329-4c47-a06c-40716dbb4bce)
 
-
-
-> 📌 Replace the image path above with your actual screenshot location  
+> 📌 Replace the image path above with your actual screenshot  
 > (for example: `./assets/todo.png` or `./public/todo.png`)
 
 ---
@@ -55,6 +67,7 @@ You can help by:
 - Adding new features 🚀
 - Fixing bugs 🐞
 - Refactoring and optimizing code ⚡
+- Building and integrating a backend 🔧
 
 All contributions are welcome and appreciated.
 
@@ -65,7 +78,7 @@ All contributions are welcome and appreciated.
 - React
 - Vite
 - JavaScript
-- CSS / Tailwind CSS (if used)
+- Tailwind CSS
 
 ---
 
@@ -81,4 +94,3 @@ Every contribution and idea helps make this project better and more useful.
 ```bash
 npm install
 npm run dev
-
