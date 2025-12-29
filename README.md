@@ -1,16 +1,96 @@
-# React + Vite
+## ⚠️ Backend Status Notice
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> **Important:** This project currently includes **frontend implementation only**.  
+> The **backend has not been developed yet**.
 
-Currently, two official plugins are available:
+If you want to:
+- Build a backend (Node.js / Express / MongoDB / REST APIs)
+- Add authentication & user management
+- Persist tasks, lists, and subtasks  
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+You are **welcome to contribute** and use this project to **demonstrate and enhance your backend skills**.  
+All contributions are appreciated and encouraged 🚀
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+# 📝 Todo App (Open Source)
 
-## Expanding the ESLint configuration
+A modern and clean **Todo application** built with **React + Vite + Tailwind CSS**, designed to help users manage their daily tasks efficiently with a simple and intuitive user interface.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+![Todo App UI](https://github.com/user-attachments/assets/d7da622a-c329-4c47-a06c-40716dbb4bce)
+
+> 📌 Replace the image path above with your actual screenshot  
+> (for example: `./assets/todo.png` or `./public/todo.png`)
+
+---
+
+## 🚀 About the Project
+
+This Todo App focuses on **simplicity, usability, and clean design**.  
+Users can easily add, view, and manage tasks with detailed options such as tags, due dates, and subtasks.
+
+The project is **fully open source**, meaning anyone can contribute and help improve the app by adding features, enhancing UI/UX, or fixing bugs.
+
+---
+
+## ✨ Features
+
+- Add new tasks
+- View tasks for **Today** and **Upcoming**
+- Organize tasks into different lists (Personal, Work, etc.)
+- Task details panel:
+  - Description
+  - Due date
+  - Tags
+  - Subtasks
+- Clean sidebar navigation
+- Simple and user-friendly UI
+- Responsive layout
+
+---
+
+## 🎯 Project Vision
+
+- Build a **minimal yet powerful** task manager
+- Provide a **smooth and engaging user experience**
+- Keep the UI **clean, modern, and easy to understand**
+- Grow the project through **community contributions**
+
+---
+
+## 🤝 Open Source Contribution
+
+This project is open for everyone to contribute.
+
+You can help by:
+- Improving the UI/UX 🎨
+- Adding new features 🚀
+- Fixing bugs 🐞
+- Refactoring and optimizing code ⚡
+- Building and integrating a backend 🔧
+
+All contributions are welcome and appreciated.
+
+---
+
+## 🛠️ Tech Stack
+
+- React
+- Vite
+- JavaScript
+- Tailwind CSS
+
+---
+
+## ❤️ Acknowledgement
+
+I am very grateful for your **support, feedback, and suggestions** regarding this project.  
+Every contribution and idea helps make this project better and more useful.
+
+---
+
+## 📌 Getting Started
+
+```bash
+npm install
+npm run dev
