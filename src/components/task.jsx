@@ -6,6 +6,11 @@ const Task = ({ tasks, setTasks }) => {
 
   const day = new Date().toDateString();
 
+  const deleteTodo = (index) => {
+    const updatedTasks = tasks.filter((_, i) => i !== index);
+    setTasks(updatedTasks);
+  }
+
   const handleAddTask = () => {
     if (!task.trim()) return;
     setTasks([...tasks, task]);
@@ -57,7 +62,15 @@ const Task = ({ tasks, setTasks }) => {
             className="bg-white border border-gray-200 rounded-xl p-3 flex justify-between items-center hover:shadow-sm cursor-pointer"
           >
             <span>{t}</span>
+
             <span className="text-gray-300">›</span>
+                  <button
+            className="bg-[#24cfa6] w-30 h-10 rounded-lg font-semibold hover:shadow-amber-50 active:scale-90"
+            onClick={() => deleteTodo(index)}
+          >
+            delete
+          </button>
+
           </div>
         ))}
       </div>
